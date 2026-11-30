@@ -1,5 +1,5 @@
 with distinct_items as (
-select  distinct  date, isholiday, create_time
+select  distinct   date, isholiday, create_time
 from {{ ref('stg_fact') }}
 WHERE date IS NOT NULL
 order by date asc
